@@ -62,7 +62,7 @@ This repository contains a series of hands-on labs designed for SIQ/SIL branches
 
 ## Authors
 - Designed by Mr. Abdelkrime Aries
-- Lab solutions by Bouacha Chamel Nadir & Bencharef Hassane (and others as noted)
+- Lab solutions by Bouacha Chamel Nadir & Bencharef Hassane
 
 ---
 For any questions or suggestions, please open an issue.
