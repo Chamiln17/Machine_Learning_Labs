@@ -1,6 +1,6 @@
 # Machine_Learning_Labs
 
-This repository contains a series of hands-on labs designed for SIQ/SIL branches At ESI to deepen their understanding of core machine learning concepts and algorithms. Each lab focuses on a specific topic, guiding students through both theoretical foundations and practical implementations using Python and popular libraries such as NumPy, pandas, scikit-learn, and matplotlib.
+This repository contains a series of hands-on labs designed for SIQ/SIL branches At ESI to deepen our understanding of core machine learning concepts and algorithms. Each lab focuses on a specific topic, guiding students through both theoretical foundations and practical implementations using Python and popular libraries such as NumPy, pandas, scikit-learn, and matplotlib.
 
 ## Repository Structure & Lab Overviews
 
